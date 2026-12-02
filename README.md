@@ -5,16 +5,16 @@
 ---
 
 ### `── WORK // Through the breach`
-*Every project is a breach in the wall of code.*
+*Every project is a breach in the wall of code.* — [**Live Portfolio: zodex-portfolio-two.vercel.app**](https://zodex-portfolio-two.vercel.app)
 
 | # | Project | Category | Stack |
 | :---: | :--- | :--- | :--- |
 | `01` | [**Aetos Elysium Storefront**](https://aetos-elysium-storefront.aetoselysium.workers.dev/) | `E-COMMERCE / LUXURY` | `Cloudflare Workers • Frontend` |
-| `02` | [**AIWORD**](https://github.com/gametil/AIWORD) | `WEB / AI` | `JavaScript • AI` |
-| `03` | [**evomon-hub**](https://github.com/gametil/evomon-hub) | `AUTOMATION HUB` | `Lua • WindUI • ESP` |
-| `04` | [**army-commander-tycoon-hub**](https://github.com/gametil/army-commander-tycoon-hub) | `AUTOMATION HUB` | `Lua • WindUI` |
-| `05` | [**phone-empire-hub**](https://github.com/gametil/phone-empire-hub) | `AUTOMATION HUB` | `Lua • WindUI` |
-| `06` | [**kaila-mastan-jontro-pati**](https://github.com/gametil/kaila-mastan-jontro-pati) | `SCRIPTING / TOOLS` | `Lua` |
+| `02` | [**ARISE // SoulStone**](https://github.com/gametil/SoulStone) | `MINECRAFT PLUGIN / JAVA` | `Java 21 • Paper 1.21.x • 3D Packs` |
+| `03` | [**AIWORD**](https://github.com/gametil/AIWORD) | `WEB / AI` | `JavaScript • AI` |
+| `04` | [**evomon-hub**](https://github.com/gametil/evomon-hub) | `AUTOMATION HUB` | `Lua • WindUI • ESP` |
+| `05` | [**army-commander-tycoon-hub**](https://github.com/gametil/army-commander-tycoon-hub) | `AUTOMATION HUB` | `Lua • WindUI` |
+| `06` | [**phone-empire-hub**](https://github.com/gametil/phone-empire-hub) | `AUTOMATION HUB` | `Lua • WindUI` |
 
 ---
 
