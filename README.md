@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./skull-banner.svg" alt="gametil — Code that comes alive" width="100%" />
+  <img src="./skull-banner.svg" alt="zodex — Code that comes alive" width="100%" />
 </p>
 
 ---
@@ -39,7 +39,7 @@
 ```text
   {01#}   {#10}      > like.exe
  1=#0*[] []*0#=1     SYSTEM READY // CRT SHADERS ACTIVE
-  {*@+vxid+@*}       Built solo in ultraviolet light.
+  {*@+zodex+@*}       Built solo in ultraviolet light.
    [=0#*#*0=]        github.com/gametil
      {*#*#*}
        {*}
