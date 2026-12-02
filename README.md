@@ -1,24 +1,30 @@
 <p align="center">
-  <img src="./skull-banner.svg" alt="gametil — Skull of Codes" width="100%" />
+  <img src="./skull-banner.svg" alt="gametil — Code that comes alive" width="100%" />
 </p>
 
 ---
 
-### `> whoami`
+### `── WORK // Through the breach`
+*Every project is a breach in the wall of code.*
 
-Building **interactive frontend experiences**, **custom WebGL/GLSL visuals**, and **automation tooling** from scratch.
-
-- **Currently exploring:** Real-time 3D ASCII/CRT shaders, React + Three.js architectures, and high-speed automation workflows
-- **Languages & Tools:** JavaScript / TypeScript, Lua, Python, GLSL, React, Three.js, Vite, Tailwind CSS, Node.js
-- **Status:** `SYSTEM READY // OPEN FOR COLLABS`
+| # | Project | Category | Stack |
+| :---: | :--- | :--- | :--- |
+| `01` | [**Aetos Elysium Storefront**](https://aetos-elysium-storefront.aetoselysium.workers.dev/) | `E-COMMERCE / LUXURY` | `Cloudflare Workers • Frontend` |
+| `02` | [**AIWORD**](https://github.com/gametil/AIWORD) | `WEB / AI` | `JavaScript • AI` |
+| `03` | [**evomon-hub**](https://github.com/gametil/evomon-hub) | `AUTOMATION HUB` | `Lua • WindUI • ESP` |
+| `04` | [**army-commander-tycoon-hub**](https://github.com/gametil/army-commander-tycoon-hub) | `AUTOMATION HUB` | `Lua • WindUI` |
+| `05` | [**phone-empire-hub**](https://github.com/gametil/phone-empire-hub) | `AUTOMATION HUB` | `Lua • WindUI` |
+| `06` | [**kaila-mastan-jontro-pati**](https://github.com/gametil/kaila-mastan-jontro-pati) | `SCRIPTING / TOOLS` | `Lua` |
 
 ---
 
-### `> tech_stack`
+### `── STACK // What I work with`
+*The tools I ship projects with every day — from markup to WebGL.*
 
 <p>
   <img src="https://img.shields.io/badge/React-090214?style=flat-square&logo=react&logoColor=c084fc" alt="React" />
   <img src="https://img.shields.io/badge/Three.js-090214?style=flat-square&logo=threedotjs&logoColor=e879f9" alt="Three.js" />
+  <img src="https://img.shields.io/badge/WebGL_%2F_GLSL-090214?style=flat-square&logo=webgl&logoColor=a855f7" alt="WebGL / GLSL" />
   <img src="https://img.shields.io/badge/JavaScript-090214?style=flat-square&logo=javascript&logoColor=c084fc" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-090214?style=flat-square&logo=typescript&logoColor=e879f9" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-090214?style=flat-square&logo=tailwindcss&logoColor=c084fc" alt="Tailwind CSS" />
@@ -30,18 +36,11 @@ Building **interactive frontend experiences**, **custom WebGL/GLSL visuals**, an
 
 ---
 
-### `> featured_repositories`
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**AIWORD**](https://github.com/gametil/AIWORD) | AI-powered word & text project | `Web / AI` |
-| [**evomon-hub**](https://github.com/gametil/evomon-hub) | Evomon `[S3 TRADE]` WindUI Hub — Wild Radar, ESP, Auto Battle, Teleports | `Lua / WindUI` |
-| [**army-commander-tycoon-hub**](https://github.com/gametil/army-commander-tycoon-hub) | Army Commander Tycoon WindUI Automation Hub — Auto Upgrade, AFK Oil, Conquest | `Lua / WindUI` |
-| [**phone-empire-hub**](https://github.com/gametil/phone-empire-hub) | Build a Phone Empire auto hub — auto research, phone pipeline, AFK | `Lua / WindUI` |
-| [**kaila-mastan-jontro-pati**](https://github.com/gametil/kaila-mastan-jontro-pati) | PS99 Hatch Wars Scripts — auto boss fighter & event egg auto-hatcher | `Lua` |
-
----
-
-<p align="center">
-  <code>&gt; CONNECTION ESTABLISHED // GITHUB.COM/GAMETIL</code>
-</p>
+```text
+  {01#}   {#10}      > like.exe
+ 1=#0*[] []*0#=1     SYSTEM READY // CRT SHADERS ACTIVE
+  {*@+vxid+@*}       Built solo in ultraviolet light.
+   [=0#*#*0=]        github.com/gametil
+     {*#*#*}
+       {*}
+```
