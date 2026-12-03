@@ -36,6 +36,20 @@
 
 ---
 
+### `── Q&A // Ask a Question`
+*Have a question about my projects, shaders, plugins, or collabs? Start a thread directly on GitHub Discussions.*
+
+<p>
+  <a href="https://github.com/gametil/gametil/discussions/new?category=q-a">
+    <img src="https://img.shields.io/badge/ASK_A_QUESTION-Q%26A-7C3AED?style=for-the-badge&logo=github&logoColor=f3effa" alt="Ask a Question on GitHub Discussions" />
+  </a>
+  <a href="https://github.com/gametil/gametil/discussions">
+    <img src="https://img.shields.io/badge/BROWSE_DISCUSSIONS-OPEN-090214?style=for-the-badge&logo=githubsponsors&logoColor=e879f9" alt="Browse GitHub Discussions" />
+  </a>
+</p>
+
+---
+
 ```text
   {01#}   {#10}      > like.exe
  1=#0*[] []*0#=1     SYSTEM READY // CRT SHADERS ACTIVE
